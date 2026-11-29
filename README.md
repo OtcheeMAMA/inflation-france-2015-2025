@@ -50,6 +50,3 @@ Détail complet dans la feuille `Sources`.
 - Analyse descriptive : aucune causalité n'est établie.
 - L'agrégat UE d'Eurostat change de périmètre avec les élargissements.
 
-## Ouverture
-
-Ouvrir le classeur dans Excel (aucune macro). Pour modifier les seuils ou les bornes de phases, changer les cellules à fond jaune ou en police bleue ; tout se recalcule.
